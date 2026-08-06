@@ -17,9 +17,20 @@ attached.
 
 | Stage | Repo | What it does |
 |---|---|---|
-| 1. Export & stream | [RevitWebSocketAddin](https://github.com/bsu-mt/RevitWebSocketAddin) | Revit add-in that exports the active 3D view to OBJ/MTL and streams it to a WebSocket server. |
-| 2. Receive & load | [UniWeb](https://github.com/bsu-mt/UniWeb) | Unity package that downloads OBJ/MTL from the same server, loads it at runtime, and can save it as a prefab. |
-| 3. Visualize in MR | [HoloLens-LCA-Viewer](https://github.com/bsu-mt/HoloLens-LCA-Viewer) | MRTK3-based Unity project that deploys the model to HoloLens 2 with LCA data attached. |
+| 1. Export & stream | [Revit-Exporter-to-WebSocket-Server](https://github.com/bsu-mt/Revit-Exporter-to-WebSocket-Server) | Revit add-in that exports the active 3D view to OBJ/MTL and streams it to a WebSocket server. |
+| 2. Receive & load | [Unity-Importer-from-WebSocket-Server](https://github.com/bsu-mt/Unity-Importer-from-WebSocket-Server) | Unity package that downloads OBJ/MTL from the same server, loads it at runtime, and can save it as a prefab. |
+| 3. Visualize in MR | [HoloLens-Viewer-for-Unity](https://github.com/bsu-mt/HoloLens-Viewer-for-Unity) | MRTK3-based Unity project that deploys the model to HoloLens 2 with LCA data attached. |
+
+## In development: RobotStudio → Unity → Quest 2 pipeline
+
+Active research & prototyping — exporting an ABB RobotStudio robot-arm
+assembly simulation (geometry, joint motion, I/O signals) into a package a
+Unity app can play back interactively on Meta Quest 2.
+
+| Stage | Repo | Status |
+|---|---|---|
+| 1. Export | [RobotStudio-Exporter-for-Unity](https://github.com/bsu-mt/RobotStudio-Exporter-for-Unity) | Skeleton only — no RobotStudio API integration code yet. |
+| 2. Import & playback | [Unity-Importer-from-RobotStudio](https://github.com/bsu-mt/Unity-Importer-from-RobotStudio) | Early / v0 — project skeleton done, import/playback logic not started. |
 
 ## Other projects
 
