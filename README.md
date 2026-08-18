@@ -39,9 +39,10 @@ Unity app can play back interactively on Meta Quest 2.
   checks, duct/pipe sizing checks, and equipment tagging checks, all driven
   by editable JSON rule files and unit tested independent of Revit. Rules
   are grounded in real standards (SMACNA, ASME B36.10M/19M, ASHRAE
-  terminology). Includes an early **AI Copilot prototype** — plain-English
-  questions routed to the right check via a swappable LLM tool-calling
-  layer (local/free via Ollama, or a hosted Claude model).
+  terminology). Includes an **AI Copilot** ribbon button — plain-English
+  questions routed to the right check and run live against the open Revit
+  document, via a swappable LLM tool-calling layer (local/free via Ollama,
+  or a hosted Claude model).
 
 ## Skills
 
