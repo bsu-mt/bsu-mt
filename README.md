@@ -3,7 +3,7 @@
 BIM Automation Engineer / Revit API Developer
 
 I build tools that automate BIM workflows and connect Revit models to other
-platforms — pyRevit extensions that catch model QC issues, BIM-XR pipelines
+platforms, pyRevit extensions that catch model QC issues, BIM-XR pipelines
 that bring Revit and RobotStudio into mixed reality, and personal automation
 tools for everyday workflows.
 
