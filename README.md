@@ -7,7 +7,7 @@ platforms, pyRevit extensions that catch model QC issues, BIM-XR pipelines
 that bring Revit and RobotStudio into mixed reality, and personal automation
 tools for everyday workflows.
 
-Portfolio: **[bsu-mt.github.io](https://bsu-mt.github.io)**
+**Portfolio**: **[bsu-mt.github.io](https://bsu-mt.github.io)**
 
 ## BIM Automation
 
