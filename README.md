@@ -38,14 +38,16 @@ attached.
 
 ### In development: RobotStudio → Unity → Quest 2 pipeline
 
-Active research & prototyping — exporting an ABB RobotStudio robot-arm
-assembly simulation (geometry, joint motion, I/O signals) into a package a
-Unity app can play back interactively on Meta Quest 2.
+Exporting an ABB RobotStudio robot-arm assembly simulation (per-link
+geometry, joint motion timeline, I/O signal timeline) into a package a
+Unity app can play back interactively on Meta Quest 2. Import + playback
+now works end-to-end against a real RobotStudio export, including gripper
+mount attachment; still missing the on-Quest UI and device validation.
 
 | Stage | Repo | Status |
 |---|---|---|
-| 1. Export | [RobotStudio-Exporter-for-Unity](https://github.com/bsu-mt/RobotStudio-Exporter-for-Unity) | Skeleton only — no RobotStudio API integration code yet. |
-| 2. Import & playback | [Unity-Importer-from-RobotStudio](https://github.com/bsu-mt/Unity-Importer-from-RobotStudio) | Early / v0 — project skeleton done, import/playback logic not started. |
+| 1. Export | [RobotStudio-Exporter-for-Unity](https://github.com/bsu-mt/RobotStudio-Exporter-for-Unity) | RobotStudio add-in exporting per-link OBJ+MTL geometry, joint/I-O timelines, and gripper-mount detection into one package. |
+| 2. Import & playback | [Unity-Importer-from-RobotStudio](https://github.com/bsu-mt/Unity-Importer-from-RobotStudio) | Loads the export package and plays back the recorded motion end-to-end in Editor; Play/Pause/Step UI and on-device Quest 2 validation not yet started. |
 
 ## Personal Automation Tools
 
@@ -53,8 +55,9 @@ Unity app can play back interactively on Meta Quest 2.
   disk-space monitoring tool that tracks what's growing on my drives over
   time by diffing periodic [WizTree](https://diskanalyzer.com/) CSV exports.
   Tkinter GUI plus a CLI compare script, stdlib-only (no third-party
-  packages). Diffs two folder-level scans and reports the top 50 folders by
-  size change, tagging folders that newly appeared or disappeared.
+  packages) — auto-installs Python and WizTree itself if either is missing.
+  Diffs two folder-level scans and reports the top 25 folders by size
+  change, tagging folders that newly appeared or disappeared.
 
 ## Skills
 
